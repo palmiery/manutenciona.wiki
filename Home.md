@@ -4,6 +4,7 @@
   </h1>
   <p style="color: #666; font-size: 14px;">
     Estrutura do sistema, arquitetura e processos de desenvolvimento
+    (Páginas em desenvolvimento...)
   </p>
 </div>
 
