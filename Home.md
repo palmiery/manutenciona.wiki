@@ -1,6 +1,6 @@
 <div align="center" style="padding: 20px 0; border-bottom: 2px solid #eaeaea;">
   <h1 style="margin-top: 10px; font-size: 28px;">
-    Bem-vindo à documentação do projeto Manutenciona
+    Bem-vindo à documentação do Projeto Manutenciona
   </h1>
   <p style="color: #666; font-size: 14px;">
     Estrutura do sistema, arquitetura e processos de desenvolvimento
